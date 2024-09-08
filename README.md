@@ -1,37 +1,14 @@
-# Learning-spark-rec
+# 黑马头条推荐系统项目课程定位、目标
 
-#### 介绍
-推荐系统，基于spark，hbase 召回排序算法学习
+## 定位
 
-#### 软件架构
-软件架构说明
+* 课程是机器学习(包含推荐算法)算法原理在推荐系统的实践
+* 深入推荐系统的业务流场景、工具使用
+* 作为人工智能的数据挖掘(推荐系统)方向应用项目
 
+## 目标
 
-#### 安装教程
+* 熟练掌握推荐系统的实时推荐业务流
+* 熟练掌握推荐系统lambda分布式计算工具、存储工具使用
+* 熟练掌握黑马推荐离线计算、在线实时计算解决方案
 
-1.  xxxx
-2.  xxxx
-3.  xxxx
-
-#### 使用说明
-
-1.  xxxx
-2.  xxxx
-3.  xxxx
-
-#### 参与贡献
-
-1.  Fork 本仓库
-2.  新建 Feat_xxx 分支
-3.  提交代码
-4.  新建 Pull Request
-
-
-#### 特技
-
-1.  使用 Readme\_XXX.md 来支持不同的语言，例如 Readme\_en.md, Readme\_zh.md
-2.  Gitee 官方博客 [blog.gitee.com](https://blog.gitee.com)
-3.  你可以 [https://gitee.com/explore](https://gitee.com/explore) 这个地址来了解 Gitee 上的优秀开源项目
-4.  [GVP](https://gitee.com/gvp) 全称是 Gitee 最有价值开源项目，是综合评定出的优秀开源项目
-5.  Gitee 官方提供的使用手册 [https://gitee.com/help](https://gitee.com/help)
-6.  Gitee 封面人物是一档用来展示 Gitee 会员风采的栏目 [https://gitee.com/gitee-stars/](https://gitee.com/gitee-stars/)
